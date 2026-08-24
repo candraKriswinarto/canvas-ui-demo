@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#066aff"/>
+      <stop offset="100%" stop-color="#6c5ce7"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#066aff"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer ring -->
+  <circle cx="200" cy="200" r="160" fill="none" stroke="url(#g1)" stroke-width="4"/>
+  <!-- Inner ring -->
+  <circle cx="200" cy="200" r="120" fill="none" stroke="url(#g2)" stroke-width="3" opacity="0.7"/>
+  <!-- Central diamond -->
+  <polygon points="200,60 320,200 200,340 80,200" fill="none" stroke="#a855f7" stroke-width="3.5"/>
+  <!-- Inner diamond -->
+  <polygon points="200,110 270,200 200,290 130,200" fill="none" stroke="#066aff" stroke-width="2.5" opacity="0.8"/>
+  <!-- Cross lines -->
+  <line x1="60" y1="100" x2="340" y2="300" stroke="#6c5ce7" stroke-width="1.5" opacity="0.5"/>
+  <line x1="60" y1="300" x2="340" y2="100" stroke="#6c5ce7" stroke-width="1.5" opacity="0.5"/>
+  <!-- Small dots on ring -->
+  <circle cx="200" cy="40" r="6" fill="#066aff"/>
+  <circle cx="200" cy="360" r="6" fill="#a855f7"/>
+  <circle cx="40" cy="200" r="6" fill="#6c5ce7"/>
+  <circle cx="360" cy="200" r="6" fill="#066aff"/>
+  <circle cx="88" cy="88" r="4" fill="#a855f7" opacity="0.6"/>
+  <circle cx="312" cy="312" r="4" fill="#6c5ce7" opacity="0.6"/>
+  <circle cx="312" cy="88" r="4" fill="#066aff" opacity="0.6"/>
+  <circle cx="88" cy="312" r="4" fill="#a855f7" opacity="0.6"/>
+</svg>
